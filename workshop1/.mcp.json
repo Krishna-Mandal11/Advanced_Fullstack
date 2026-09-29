@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/usr/bin/php8.3",
+                "/home/kris/6CS056/week1_workshop/workshop1/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
